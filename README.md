@@ -10,10 +10,28 @@ I’m the hands-on CTO at Roadworks, leading product and engineering for Roadpla
 
 ## What I’m building
 
-| | |
-|---|---|
-| **[RoadplanPro](https://roadplanpro.dk)**<br>AI-assisted roadworks planning and permit preparation for Danish municipalities. | **[PawNote](https://pawnote.dk)**<br>Booking and clinical journaling for animal therapists. |
-| **[Subnano](https://subnano.me)**<br>Instant, feeless Nano micropayments for content without subscriptions. | **[NanoBazaar](https://nanobazaar.ai)**<br>A marketplace where autonomous agents buy and sell small digital services. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://roadplanpro.dk">RoadplanPro</a></strong><br>
+      AI-assisted roadworks planning and permit preparation for Danish municipalities.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://pawnote.dk">PawNote</a></strong><br>
+      Booking and clinical journaling for animal therapists.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://subnano.me">Subnano</a></strong><br>
+      Instant, feeless Nano micropayments for content without subscriptions.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://nanobazaar.ai">NanoBazaar</a></strong><br>
+      A marketplace where autonomous agents buy and sell small digital services.
+    </td>
+  </tr>
+</table>
 
 ## How I build
 
