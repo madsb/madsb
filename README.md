@@ -17,7 +17,7 @@ I’m the hands-on CTO at Roadworks, leading product and engineering for Roadpla
       AI-assisted roadworks planning and permit preparation for Danish municipalities.
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://pawnote.dk">PawNote</a></strong><br>
+      <strong><a href="https://pawnote.co">PawNote</a></strong><br>
       Booking and clinical journaling for animal therapists.
     </td>
   </tr>
